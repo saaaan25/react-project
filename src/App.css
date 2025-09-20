@@ -1,0 +1,128 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Estilos globales */
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor general */
+.container {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+/* === Estilos para tarjetas === */
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* --- Contador de Clics --- */
+.card-counter {
+  background: #1e293b;
+  color: #f1f5f9;
+  text-align: center;
+}
+.card-counter .count {
+  font-weight: bold;
+  color: #38bdf8;
+}
+.card-counter button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: none;
+  background: #38bdf8;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.card-counter button:hover {
+  background: #0ea5e9;
+}
+
+/* --- Lista de Tareas --- */
+.card-todo {
+  background: #f8fafc;
+}
+.card-todo .inputGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.card-todo input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+.card-todo button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.card-todo button:hover {
+  background: #059669;
+}
+.card-todo li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+/* --- Formulario Seguro --- */
+/* Tarjeta del formulario */
+.card-secure {
+  background: #fff7ed;
+  padding: 20px 20px 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+
+  display: flex;              /* Flexbox */
+  flex-direction: column;     /* Título arriba, formulario abajo */
+  justify-content: center;    /* Centrar verticalmente */
+  align-items: center;         /* Altura mínima para notar el centrado */
+}
+
+/* Formulario dentro de la tarjeta */
+.card-secure form {
+  display: flex;
+  justify-content: center; /* Centrado horizontal */
+  align-items: center;     /* Centrado vertical */
+  gap: 10px;               /* Espacio entre input y botón */
+  width: 100%;             /* Que use el ancho de la tarjeta */
+  max-width: 300px;        /* Para que no se expanda demasiado */
+}
+
+/* Input y botón */
+.card-secure input {
+  flex: 1; /* Ocupar espacio disponible */
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+.card-secure button {
+  background: #f97316;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card-secure button:hover {
+  background: #ea580c;
+}
